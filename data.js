@@ -3,1401 +3,1401 @@ window.QUIZ_DATA = [
   {
     "id": 501,
     "sourceNo": 1,
-    "jp": "油は水とは<u>混ざら</u>ない。",
-    "en": "Oil will not (　　　) with water.",
+    "jp": "食事は健康と密接に<u>結び付いて</u>いる。",
+    "en": "Diet is closely (　　　) to health.",
     "choices": [
-      "expand",
-      "unite",
-      "grasp",
-      "melt"
+      "retained",
+      "tackled",
+      "tried",
+      "tied"
     ],
-    "answer": 1,
-    "answerWord": "unite"
+    "answer": 3,
+    "answerWord": "tied"
   },
   {
     "id": 502,
     "sourceNo": 2,
-    "jp": "海外旅行をする妥当な理由の１つは，異<u>文化</u>を体験することだ。",
-    "en": "One good reason for traveling abroad is to experience different (　　　).",
+    "jp": "新しいゲーム機の重要な<u>特徴</u>はグラフィックスの質です。",
+    "en": "A key (　　　) of the new game machine is the quality of the graphics.",
     "choices": [
-      "cultures",
-      "journals",
-      "monopolies",
-      "excuses"
+      "pioneer",
+      "housework",
+      "quantity",
+      "characteristic"
     ],
-    "answer": 0,
-    "answerWord": "cultures"
+    "answer": 3,
+    "answerWord": "characteristic"
   },
   {
     "id": 503,
     "sourceNo": 3,
-    "jp": "発電<u>所</u>で火事があった。",
-    "en": "There was a fire at the power (　　　).",
+    "jp": "森林地帯にはたくさんの<u>食用の</u>キノコがある。",
+    "en": "In the woodlands there are many (　　　) mushrooms.",
     "choices": [
-      "planet",
-      "rhetoric",
-      "producer",
-      "plant"
+      "edible",
+      "attentive",
+      "internal",
+      "genuine"
     ],
-    "answer": 3,
-    "answerWord": "plant"
+    "answer": 0,
+    "answerWord": "edible"
   },
   {
     "id": 504,
     "sourceNo": 4,
-    "jp": "この花はその国のこの地方に<u>特有の</u>ものだ。",
-    "en": "These flowers are (　　　) to this part of the country.",
+    "jp": "私のいとこが先月男の子を<u>産んだ</u>。",
+    "en": "My cousin gave a (　　　) to a son last month.",
     "choices": [
-      "modest",
-      "public",
-      "plausible",
-      "unique"
+      "birth",
+      "invasion",
+      "spirit",
+      "temple"
     ],
-    "answer": 3,
-    "answerWord": "unique"
+    "answer": 0,
+    "answerWord": "birth"
   },
   {
     "id": 505,
     "sourceNo": 5,
-    "jp": "彼女が何を言おうと私には<u>重要で</u>はない。",
-    "en": "It doesn't (　　　) to me what she says.",
+    "jp": "私は<u>その間</u>に宿題をします。",
+    "en": "In the (　　　) I will do my homework.",
     "choices": [
-      "matter",
-      "prove",
-      "love",
-      "produce"
+      "landscape",
+      "prevalence",
+      "height",
+      "meantime"
     ],
-    "answer": 0,
-    "answerWord": "matter"
+    "answer": 3,
+    "answerWord": "meantime"
   },
   {
     "id": 506,
     "sourceNo": 6,
-    "jp": "人の<u>好み</u>は説明できない (蓼食う虫も好き好き) 。",
-    "en": "There is no accounting for (　　　).",
+    "jp": "その女性は厳重に<u>監視</u>されていた。",
+    "en": "The woman was under close (　　　).",
     "choices": [
-      "offense",
-      "taste",
-      "smell",
-      "likelihood"
+      "trick",
+      "guard",
+      "hold",
+      "produce"
     ],
     "answer": 1,
-    "answerWord": "taste"
+    "answerWord": "guard"
   },
   {
     "id": 507,
     "sourceNo": 7,
-    "jp": "その事故の<u>原因</u>は何だったのですか。",
-    "en": "What was the (　　　) of the accident?",
+    "jp": "自分の家を買うために十分なお金<u>を確保し</u>たい。",
+    "en": "I want to (　　　) enough money to buy my own house.",
     "choices": [
-      "rope",
-      "quality",
-      "coast",
-      "cause"
+      "observe",
+      "invite",
+      "secure",
+      "project"
     ],
-    "answer": 3,
-    "answerWord": "cause"
+    "answer": 2,
+    "answerWord": "secure"
   },
   {
     "id": 508,
     "sourceNo": 8,
-    "jp": "彼女が年を取っていることを<u>考慮</u>に入れなければならない。",
-    "en": "We must take into (　　　) the fact that she is old.",
+    "jp": "あなたの発言は本当に彼女<u>を怒らせた</u>から，謝った方がいい。",
+    "en": "Your comments really (　　　) her,so you should say sorry.",
     "choices": [
-      "allowance",
-      "assessment",
-      "account",
-      "value"
+      "admitted",
+      "separated",
+      "astonished",
+      "offended"
     ],
-    "answer": 2,
-    "answerWord": "account"
+    "answer": 3,
+    "answerWord": "offended"
   },
   {
     "id": 509,
     "sourceNo": 9,
-    "jp": "あなたがカンニングしたという<u>事実</u>は否定できない。",
-    "en": "You can't deny the (　　　) that you cheated at the examination.",
+    "jp": "この<u>健康管理</u>アプリは健康状態を記録するのに便利だ。",
+    "en": "This (　　　) app is useful for recording your state of health.",
     "choices": [
-      "center",
-      "birth",
-      "fact",
-      "academy"
+      "accent",
+      "healthcare",
+      "consideration",
+      "industry"
     ],
-    "answer": 2,
-    "answerWord": "fact"
+    "answer": 1,
+    "answerWord": "healthcare"
   },
   {
     "id": 510,
     "sourceNo": 10,
-    "jp": "ジムは腹痛の<u>治療</u>を受けた。",
-    "en": "Jim was (　　　) for stomachache.",
+    "jp": "すべての<u>哺乳類</u>は赤ちゃんに乳を与える。",
+    "en": "All (　　　) feed their babies on milk.",
     "choices": [
-      "treated",
-      "stripped",
-      "pursued",
-      "applied"
+      "civilizations",
+      "mammals",
+      "careers",
+      "peasants"
     ],
-    "answer": 0,
-    "answerWord": "treated"
+    "answer": 1,
+    "answerWord": "mammals"
   },
   {
     "id": 511,
     "sourceNo": 11,
-    "jp": "彼女は子どもたちを慎重に<u>育てた</u>。",
-    "en": "She (　　　) her children carefully.",
+    "jp": "農家は通常9月か10月に米<u>を収穫する</u>。",
+    "en": "Farmers usually (　　　) their rice in September or October.",
     "choices": [
-      "brought",
-      "grew",
-      "raised",
-      "matured"
+      "contract",
+      "maintain",
+      "obtain",
+      "harvest"
     ],
-    "answer": 2,
-    "answerWord": "raised"
+    "answer": 3,
+    "answerWord": "harvest"
   },
   {
     "id": 512,
     "sourceNo": 12,
-    "jp": "この学校にはあまり<u>女性</u>教師がいない。",
-    "en": "There aren't many (　　　) teachers at this school.",
+    "jp": "アルコールを飲み過ぎると<u>肝臓</u>を傷めるだろう。",
+    "en": "Drinking too much alcohol will damage your (　　　).",
     "choices": [
-      "mental",
-      "female",
-      "voluntary",
-      "disastrous"
+      "heart",
+      "liver",
+      "lung",
+      "stomach"
     ],
     "answer": 1,
-    "answerWord": "female"
+    "answerWord": "liver"
   },
   {
     "id": 513,
     "sourceNo": 13,
-    "jp": "摩擦は熱を<u>起こす</u>。",
-    "en": "Friction (　　　) heat.",
+    "jp": "試験に落ちた学生は<u>１人もいな</u>かった。",
+    "en": "(　　　) of the students failed the test.",
     "choices": [
-      "complains",
-      "proposes",
-      "relaxes",
-      "generates"
+      "All",
+      "None",
+      "Either",
+      "Both"
     ],
-    "answer": 3,
-    "answerWord": "generates"
+    "answer": 1,
+    "answerWord": "None"
   },
   {
     "id": 514,
     "sourceNo": 14,
-    "jp": "私がシャワーを浴びている<u>間に</u>あなたのメールが届いた。",
-    "en": "Your text arrived (　　　) I was taking a shower.",
+    "jp": "彼は貧しくはないし，年をとって<u>もいない</u>。",
+    "en": "He is not poor,(　　　) is he old.",
     "choices": [
+      "or",
       "nor",
-      "while",
-      "wherever",
-      "though"
+      "both",
+      "either"
     ],
     "answer": 1,
-    "answerWord": "while"
+    "answerWord": "nor"
   },
   {
     "id": 515,
     "sourceNo": 15,
-    "jp": "私はかさを電車に<u>置き忘れた</u>ようだ。",
-    "en": "I think I (　　　) my umbrella on the train.",
+    "jp": "<u>どこかほかの所</u>へ行こう。",
+    "en": "Let's go (　　　).",
     "choices": [
-      "left",
-      "dismissed",
-      "concentrated",
-      "attached"
+      "wherever",
+      "everywhere",
+      "elsewhere",
+      "whereas"
     ],
-    "answer": 0,
-    "answerWord": "left"
+    "answer": 2,
+    "answerWord": "elsewhere"
   },
   {
     "id": 516,
     "sourceNo": 16,
-    "jp": "ライオンは家族の集団で<u>狩りをする</u>。",
-    "en": "Lions (　　　) in family groups.",
+    "jp": "泥棒が刑務所に送られた時，<u>被害者たち</u>は満足した。",
+    "en": "The (　　　) were satisfied when the thief was sent to prison.",
     "choices": [
-      "revolve",
-      "hunt",
-      "lie",
-      "hit"
+      "problems",
+      "strokes",
+      "destinies",
+      "victims"
     ],
-    "answer": 1,
-    "answerWord": "hunt"
+    "answer": 3,
+    "answerWord": "victims"
   },
   {
     "id": 517,
     "sourceNo": 17,
-    "jp": "奈良に行く<u>代わりに</u>，私たちは京都に行くことにした。",
-    "en": "(　　　) of going to Nara,we decided to go to Kyoto.",
+    "jp": "その事故の<u>死亡者数</u>は50人にのぼった。",
+    "en": "The death (　　　) from the accident rose to 50.",
     "choices": [
-      "Instead",
-      "Permanently",
-      "Apart",
-      "Far"
+      "situation",
+      "cabin",
+      "toll",
+      "reputation"
     ],
-    "answer": 0,
-    "answerWord": "Instead"
+    "answer": 2,
+    "answerWord": "toll"
   },
   {
     "id": 518,
     "sourceNo": 18,
-    "jp": "私のここでの<u>役割</u>は，あなたが私たちの気持ちを理解するのを手助けすることです。",
-    "en": "My (　　　) here is to help you understand our feelings.",
+    "jp": "兵士たちは国のために命<u>を犠牲にした</u>。",
+    "en": "The soldiers (　　　) their lives for their country.",
     "choices": [
-      "summary",
-      "continent",
-      "role",
-      "property"
+      "sacrificed",
+      "entertained",
+      "deprived",
+      "identified"
     ],
-    "answer": 2,
-    "answerWord": "role"
+    "answer": 0,
+    "answerWord": "sacrificed"
   },
   {
     "id": 519,
     "sourceNo": 19,
-    "jp": "<u>健康で</u>あることほど大切なものはない。",
-    "en": "Nothing is more valuable than to be (　　　).",
+    "jp": "この国では労働力<u>不足</u>が非常に深刻だ。",
+    "en": "The labor (　　　) is very acute in this country.",
     "choices": [
-      "comparable",
-      "imaginative",
-      "full",
-      "healthy"
+      "phenomenon",
+      "shortage",
+      "adjustment",
+      "evidence"
     ],
-    "answer": 3,
-    "answerWord": "healthy"
+    "answer": 1,
+    "answerWord": "shortage"
   },
   {
     "id": 520,
     "sourceNo": 20,
-    "jp": "その会社はコンピューターの部品<u>を生産している</u>。",
-    "en": "The company (　　　) parts for computers.",
+    "jp": "長い夏のせいでこの地方では水が<u>不足して</u>きている。",
+    "en": "Water has become (　　　) in this region due to the long summer.",
     "choices": [
-      "lowers",
-      "attracts",
-      "prevents",
-      "produces"
+      "scarce",
+      "intense",
+      "regular",
+      "remarkable"
     ],
-    "answer": 3,
-    "answerWord": "produces"
+    "answer": 0,
+    "answerWord": "scarce"
   },
   {
     "id": 521,
     "sourceNo": 21,
-    "jp": "海外に留学するなんて想像も<u>していなかった</u>。",
-    "en": "I (　　　) imagined that I would study abroad.",
+    "jp": "私はあなたの経歴に<u>興味があ</u>る。",
+    "en": "I am (　　　) about your background.",
     "choices": [
-      "never",
-      "precisely",
-      "frankly",
-      "quite"
+      "unacceptable",
+      "enormous",
+      "curious",
+      "close"
     ],
-    "answer": 0,
-    "answerWord": "never"
+    "answer": 2,
+    "answerWord": "curious"
   },
   {
     "id": 522,
     "sourceNo": 22,
-    "jp": "最近彼は花粉症に<u>苦しんで</u>いる。",
-    "en": "These days,he is (　　　) from hay fever.",
+    "jp": "この記事によるとヨーロッパに<u>類人猿</u>はいないとのことだ。",
+    "en": "This article says that (　　　) are not found in Europe.",
     "choices": [
-      "solving",
-      "reducing",
-      "wasting",
-      "suffering"
+      "margin",
+      "weakness",
+      "apes",
+      "closet"
     ],
-    "answer": 3,
-    "answerWord": "suffering"
+    "answer": 2,
+    "answerWord": "apes"
   },
   {
     "id": 523,
     "sourceNo": 23,
-    "jp": "今朝からずっとこの記事を理解しようと<u>必死になって</u>います。",
-    "en": "I've been (　　　) to understand this article since this morning.",
+    "jp": "サルも類人猿も人間もみな<u>霊長類</u>である。",
+    "en": "Monkeys,apes and humans are all (　　　).",
     "choices": [
-      "resuming",
-      "embarking",
-      "struggling",
-      "spreading"
+      "shortages",
+      "primates",
+      "proportions",
+      "investments"
     ],
-    "answer": 2,
-    "answerWord": "struggling"
+    "answer": 1,
+    "answerWord": "primates"
   },
   {
     "id": 524,
     "sourceNo": 24,
-    "jp": "その会社の主な問題は現金<u>不足</u>だった。",
-    "en": "The company's main problem was a (　　　) of cash.",
+    "jp": "食べるものは<u>たくさん</u>あるので，空腹を心配する必要はない。",
+    "en": "There is (　　　) to eat,so don't worry about being hungry.",
     "choices": [
-      "lack",
-      "laboratory",
-      "solitude",
-      "disruption"
+      "rest",
+      "organ",
+      "contract",
+      "plenty"
     ],
-    "answer": 0,
-    "answerWord": "lack"
+    "answer": 3,
+    "answerWord": "plenty"
   },
   {
     "id": 525,
     "sourceNo": 25,
-    "jp": "彼らは<u>人</u>権を守るために行動した。",
-    "en": "They acted to protect (　　　) rights.",
+    "jp": "自転車は街を探索するのに最も<u>便利な</u>方法です。",
+    "en": "The bicycle is the most (　　　) way to explore the city.",
     "choices": [
-      "harsh",
-      "dirty",
-      "human",
-      "significant"
+      "formal",
+      "organic",
+      "different",
+      "convenient"
     ],
-    "answer": 2,
-    "answerWord": "human"
+    "answer": 3,
+    "answerWord": "convenient"
   },
   {
     "id": 526,
     "sourceNo": 26,
-    "jp": "その事故は昨夜遅くに<u>起きた</u>。",
-    "en": "The accident (　　　) late last night.",
+    "jp": "彼は大学について実に<u>役に立つ</u>アドバイスをくれた。",
+    "en": "He gave me some really (　　　) advice about university.",
     "choices": [
-      "computed",
-      "picked",
-      "interfered",
-      "happened"
+      "verbal",
+      "proportional",
+      "helpful",
+      "massive"
     ],
-    "answer": 3,
-    "answerWord": "happened"
+    "answer": 2,
+    "answerWord": "helpful"
   },
   {
     "id": 527,
     "sourceNo": 27,
-    "jp": "火事は町の広い<u>地域</u>を焼き尽くした。",
-    "en": "The fire destroyed a large (　　　) of the town.",
+    "jp": "日本で働く多くの女性が，職場での性的<u>差別</u>について不満を漏らしている。",
+    "en": "Many women working in Japan complain about sexual (　　　) in the office.",
     "choices": [
-      "border",
-      "chip",
-      "area",
-      "navy"
+      "discrimination",
+      "cultivation",
+      "permission",
+      "institute"
     ],
-    "answer": 2,
-    "answerWord": "area"
+    "answer": 0,
+    "answerWord": "discrimination"
   },
   {
     "id": 528,
     "sourceNo": 28,
-    "jp": "君が言うことは<u>道理</u>に合っている。",
-    "en": "There is (　　　) in what you say.",
+    "jp": "<u>前の</u>年の収入の増加は7％でした。",
+    "en": "The increase in income for the (　　　) year was 7 percent.",
     "choices": [
-      "insurance",
-      "reason",
-      "rest",
-      "facility"
+      "previous",
+      "long",
+      "pure",
+      "excellent"
     ],
-    "answer": 1,
-    "answerWord": "reason"
+    "answer": 0,
+    "answerWord": "previous"
   },
   {
     "id": 529,
     "sourceNo": 29,
-    "jp": "その国の<u>西側</u>は「夢の土地」と呼ばれた。",
-    "en": "The (　　　) part of the country was called “the land of dreams”.",
+    "jp": "私には新しいコンピューターを買う<u>余裕はない</u>。",
+    "en": "I can't (　　　) to buy a new computer.",
     "choices": [
-      "western",
-      "westerner",
-      "northwestern",
-      "central"
+      "terrify",
+      "inspire",
+      "afford",
+      "engage"
     ],
-    "answer": 0,
-    "answerWord": "western"
+    "answer": 2,
+    "answerWord": "afford"
   },
   {
     "id": 530,
     "sourceNo": 30,
-    "jp": "30歳未満の<u>大多数</u>の人がこの提案に賛成している。",
-    "en": "The (　　　) of people under 30 agree with this proposal.",
+    "jp": "彼はとても<u>裕福な</u>家庭の出身だ。",
+    "en": "He comes from a very (　　　) family.",
     "choices": [
-      "stability",
-      "politics",
-      "majority",
-      "gift"
+      "wealthy",
+      "voluntary",
+      "abstract",
+      "tough"
     ],
-    "answer": 2,
-    "answerWord": "majority"
+    "answer": 0,
+    "answerWord": "wealthy"
   },
   {
     "id": 531,
     "sourceNo": 31,
-    "jp": "彼は勉強する十分な時間がなかった<u>にもかかわらず</u>，試験に合格した。",
-    "en": "(　　　) he didn't have enough time to study,he passed the test.",
+    "jp": "彼はとても裕福だったので，彼の世話をする<u>使用人</u>がいた。",
+    "en": "He was very rich,so he had (　　　) to look after him.",
     "choices": [
-      "Since",
-      "Though",
-      "Whenever",
-      "Whereas"
+      "resistances",
+      "disputes",
+      "economics",
+      "servants"
     ],
-    "answer": 1,
-    "answerWord": "Though"
+    "answer": 3,
+    "answerWord": "servants"
   },
   {
     "id": 532,
     "sourceNo": 32,
-    "jp": "母は<u>かつて</u>，教師として働いていた。",
-    "en": "My mother worked as a teacher in the (　　　).",
+    "jp": "アメリカ大陸での<u>奴隷</u>貿易は中南米における砂糖に対するヨーロッパの関心と密接な関係があった。",
+    "en": "The (　　　) trade in the New World was closely related to European sugar interests in Latin America.",
     "choices": [
-      "trouble",
-      "optimism",
-      "past",
-      "section"
+      "slam",
+      "slave",
+      "prisoner",
+      "servant"
     ],
-    "answer": 2,
-    "answerWord": "past"
+    "answer": 1,
+    "answerWord": "slave"
   },
   {
     "id": 533,
     "sourceNo": 33,
-    "jp": "2つ目の映画は<u>かなり</u>よかったが，私は最初の映画の方がよかったと思う。",
-    "en": "The second movie was (　　　) good,but I think the first one was better.",
+    "jp": "英語ではこの語の<u>定義</u>は何ですか。",
+    "en": "What is the (　　　) of this word in English?",
     "choices": [
-      "consequently",
-      "currently",
-      "quite",
-      "regularly"
+      "definition",
+      "myth",
+      "angle",
+      "translation"
     ],
-    "answer": 2,
-    "answerWord": "quite"
+    "answer": 0,
+    "answerWord": "definition"
   },
   {
     "id": 534,
     "sourceNo": 34,
-    "jp": "私はガールフレンドの誕生日に<u>高価な</u>腕時計を買った。",
-    "en": "I bought my girlfriend an (　　　) watch for her birthday.",
+    "jp": "辞書はこの単語をどのように<u>定義して</u>いますか。",
+    "en": "How does the dictionary (　　　) this word?",
     "choices": [
-      "essential",
-      "immortal",
-      "expensive",
-      "organic"
+      "disappoint",
+      "define",
+      "hurt",
+      "reflect"
     ],
-    "answer": 2,
-    "answerWord": "expensive"
+    "answer": 1,
+    "answerWord": "define"
   },
   {
     "id": 535,
     "sourceNo": 35,
-    "jp": "この標識は駐車禁止を<u>意味する</u>。",
-    "en": "This sign (　　　) that you cannot park here.",
+    "jp": "彼らはチームメンバーの間で賞金<u>を分配した</u>。",
+    "en": "They (　　　) the prize money among the team members.",
     "choices": [
-      "accounts",
-      "means",
-      "bleeds",
-      "selects"
+      "divided",
+      "reflected",
+      "guided",
+      "pulled"
     ],
-    "answer": 1,
-    "answerWord": "means"
+    "answer": 0,
+    "answerWord": "divided"
   },
   {
     "id": 536,
     "sourceNo": 36,
-    "jp": "その老人はその箱を開くこと<u>さえも</u>しなかった。",
-    "en": "The old man didn't (　　　) open the box.",
+    "jp": "私たちは勘定<u>を折半した</u>。",
+    "en": "We (　　　) the bill between us.",
     "choices": [
-      "strictly",
-      "certainly",
-      "quickly",
-      "even"
+      "guided",
+      "split",
+      "populated",
+      "activated"
     ],
-    "answer": 3,
-    "answerWord": "even"
+    "answer": 1,
+    "answerWord": "split"
   },
   {
     "id": 537,
     "sourceNo": 37,
-    "jp": "世界の食品廃棄物の<u>量</u>は衝撃的だ。",
-    "en": "The (　　　) of food waste in the world is shocking.",
+    "jp": "その化学物質は特定の条件下で人体にとって<u>毒</u>になり得る。",
+    "en": "The chemical can be (　　　) to the human body under certain conditions.",
     "choices": [
-      "amount",
-      "opinion",
-      "evaluation",
-      "conclusion"
+      "poison",
+      "medicine",
+      "congestion",
+      "passage"
     ],
     "answer": 0,
-    "answerWord": "amount"
+    "answerWord": "poison"
   },
   {
     "id": 538,
     "sourceNo": 38,
-    "jp": "彼は私の<u>心</u>を見抜いている。",
-    "en": "He has an insight into my (　　　).",
+    "jp": "彼は寝ている子供を起こさないように<u>注意深く</u>ドアを開けた。",
+    "en": "He (　　　) opened the door so as not to wake the sleeping child.",
     "choices": [
-      "mind",
-      "policy",
-      "inside",
-      "mood"
+      "carefully",
+      "namely",
+      "gently",
+      "seemingly"
     ],
     "answer": 0,
-    "answerWord": "mind"
+    "answerWord": "carefully"
   },
   {
     "id": 539,
     "sourceNo": 39,
-    "jp": "<u>はっきりと</u>簡潔に書きなさい。",
-    "en": "Write (　　　) and concisely.",
+    "jp": "そのチョコレートは少量の<u>アルコール</u>を含んでいる。",
+    "en": "The chocolate contains a little (　　　).",
     "choices": [
-      "namely",
-      "simply",
-      "clearly",
-      "absolutely"
+      "breed",
+      "dozen",
+      "cargo",
+      "alcohol"
     ],
-    "answer": 2,
-    "answerWord": "clearly"
+    "answer": 3,
+    "answerWord": "alcohol"
   },
   {
     "id": 540,
     "sourceNo": 40,
-    "jp": "うちは大きな家なので，兄と私は<u>別々の</u>部屋を持っている。",
-    "en": "We have a big house,so my brother and I have (　　　) rooms.",
+    "jp": "母はコーヒーに<u>はまって</u>いて，１日５杯は飲む。",
+    "en": "My mother is (　　　) to coffee and has five cups a day.",
     "choices": [
-      "visible",
-      "rural",
-      "separate",
-      "tolerant"
+      "fascinated",
+      "delighted",
+      "attracted",
+      "addicted"
     ],
-    "answer": 2,
-    "answerWord": "separate"
+    "answer": 3,
+    "answerWord": "addicted"
   },
   {
     "id": 541,
     "sourceNo": 41,
-    "jp": "<u>一人に</u>しないでください。",
-    "en": "Please don't leave me (　　　).",
+    "jp": "これら2つの要因は互いに<u>無関係で</u>ある。",
+    "en": "These two factors are (　　　) of each other.",
     "choices": [
-      "instantly",
-      "instead",
-      "alone",
-      "broadly"
+      "minor",
+      "original",
+      "deaf",
+      "independent"
     ],
-    "answer": 2,
-    "answerWord": "alone"
+    "answer": 3,
+    "answerWord": "independent"
   },
   {
     "id": 542,
     "sourceNo": 42,
-    "jp": "彼は簡単に車<u>を操縦する</u>ことができた。",
-    "en": "He was able to (　　　) the car easily.",
+    "jp": "より<u>効率的な</u>方法を探してみましょう。",
+    "en": "Let's find a more (　　　) process.",
     "choices": [
-      "control",
-      "celebrate",
-      "remove",
-      "overcome"
+      "short",
+      "artificial",
+      "quiet",
+      "efficient"
     ],
-    "answer": 0,
-    "answerWord": "control"
+    "answer": 3,
+    "answerWord": "efficient"
   },
   {
     "id": 543,
     "sourceNo": 43,
-    "jp": "<u>例</u>を挙げればスキーやスノーボードなど，楽しいことがたくさんある。",
-    "en": "There are many great things to do,for (　　　),skiing or snowboarding.",
+    "jp": "彼は本当の気持ちを笑顔で<u>隠した</u>。",
+    "en": "He (　　　) his true feelings with a smile.",
     "choices": [
-      "companion",
-      "instance",
-      "difference",
-      "fertility"
+      "released",
+      "dismissed",
+      "mended",
+      "masked"
     ],
-    "answer": 1,
-    "answerWord": "instance"
+    "answer": 3,
+    "answerWord": "masked"
   },
   {
     "id": 544,
     "sourceNo": 44,
-    "jp": "ジュディーは学費をおばさんに<u>頼っている</u>。",
-    "en": "Judy (　　　) on her aunt for her school expenses.",
+    "jp": "このデータのいくつかは<u>間違っている</u>ようだ。",
+    "en": "Some of this data appears (　　　).",
     "choices": [
-      "evolves",
-      "depends",
-      "refers",
-      "forgets"
+      "local",
+      "important",
+      "false",
+      "lovely"
     ],
-    "answer": 1,
-    "answerWord": "depends"
+    "answer": 2,
+    "answerWord": "false"
   },
   {
     "id": 545,
     "sourceNo": 45,
-    "jp": "健康的な食事は体重を減らす最も<u>効果的な</u>方法だ。",
-    "en": "A healthy diet is the most (　　　) way to lose weight.",
+    "jp": "強情なのが彼女の<u>欠点</u>だ。",
+    "en": "Stubbornness is her (　　　).",
     "choices": [
-      "ultimate",
-      "fixed",
-      "intimate",
-      "effective"
+      "habit",
+      "abuse",
+      "appeal",
+      "fault"
     ],
     "answer": 3,
-    "answerWord": "effective"
+    "answerWord": "fault"
   },
   {
     "id": 546,
     "sourceNo": 46,
-    "jp": "弁護士は彼女は無実だと<u>主張した</u>。",
-    "en": "The lawyer (　　　) that she was innocent.",
+    "jp": "その家はたくさんのバラの木に<u>囲まれて</u>いる。",
+    "en": "The house is (　　　) by a lot of rose trees.",
     "choices": [
-      "confirmed",
-      "claimed",
-      "required",
-      "referred"
+      "exchanged",
+      "awarded",
+      "surrounded",
+      "acquired"
     ],
-    "answer": 1,
-    "answerWord": "claimed"
+    "answer": 2,
+    "answerWord": "surrounded"
   },
   {
     "id": 547,
     "sourceNo": 47,
-    "jp": "その男は責任者に会わせるよう<u>に要求した</u>。",
-    "en": "The man (　　　) to see the manager.",
+    "jp": "今年，列車の料金が<u>わずかに</u>上がった。",
+    "en": "The train fare has increased (　　　) this year.",
     "choices": [
-      "demanded",
-      "replaced",
-      "invented",
-      "avoided"
+      "late",
+      "specifically",
+      "merely",
+      "slightly"
     ],
-    "answer": 0,
-    "answerWord": "demanded"
+    "answer": 3,
+    "answerWord": "slightly"
   },
   {
     "id": 548,
     "sourceNo": 48,
-    "jp": "その店は必要な事務用品をすべて<u>供給して</u>くれる。",
-    "en": "That store (　　　) us with all the office equipment we need.",
+    "jp": "彼はどんな時も危険を冒すことを<u>嫌う</u>。",
+    "en": "He (　　　) running a risk at any time.",
     "choices": [
-      "enlarges",
-      "threatens",
-      "bans",
-      "supplies"
+      "ventures",
+      "manages",
+      "prefers",
+      "dislikes"
     ],
     "answer": 3,
-    "answerWord": "supplies"
+    "answerWord": "dislikes"
   },
   {
     "id": 549,
     "sourceNo": 49,
-    "jp": "このひも<u>を引っぱ</u>って箱を開けてください。",
-    "en": "(　　　) this string to open the box.",
+    "jp": "私たちのクラスでさえ生徒の英語の能力は<u>さまざま</u>だ。",
+    "en": "Even within our class there is a (　　　) in the English ability of the students.",
     "choices": [
-      "Float",
-      "Express",
-      "Stretch",
-      "Pull"
+      "variation",
+      "decision",
+      "gas",
+      "volunteer"
     ],
-    "answer": 3,
-    "answerWord": "Pull"
+    "answer": 0,
+    "answerWord": "variation"
   },
   {
     "id": 550,
     "sourceNo": 50,
-    "jp": "その男は自分が無実であること<u>を証明し</u>ようとした。",
-    "en": "The man tried to (　　　) that he was innocent.",
+    "jp": "彼女の考えは彼の考えとは<u>異なる</u>。",
+    "en": "Her idea (　　　) from his idea.",
     "choices": [
-      "promote",
-      "prove",
-      "represent",
-      "embarrass"
+      "differs",
+      "motivates",
+      "serves",
+      "cancels"
     ],
-    "answer": 1,
-    "answerWord": "prove"
+    "answer": 0,
+    "answerWord": "differs"
   },
   {
     "id": 551,
     "sourceNo": 51,
-    "jp": "私たちは両親から<u>遺伝子</u>を受け継いでいる。",
-    "en": "We inherit our (　　　) from our parents.",
+    "jp": "彼女が健康なのは，<u>1つには</u>よく笑うからだ。",
+    "en": "She's healthy (　　　) because she laughs a lot.",
     "choices": [
-      "counters",
-      "minerals",
-      "genes",
-      "colonies"
+      "toward",
+      "fairly",
+      "partly",
+      "usually"
     ],
     "answer": 2,
-    "answerWord": "genes"
+    "answerWord": "partly"
   },
   {
     "id": 552,
     "sourceNo": 52,
-    "jp": "私は学校で<u>基本的な</u>フランス語を勉強したが，今は何も覚えていない。",
-    "en": "I studied (　　　) French at school,but I can't remember any of it now.",
+    "jp": "答えはほんの<u>部分的に</u>しか正しくなかった。",
+    "en": "The answer was only (　　　) correct.",
     "choices": [
-      "instinctive",
-      "specific",
-      "basic",
-      "useful"
+      "remarkably",
+      "finally",
+      "partially",
+      "forth"
     ],
     "answer": 2,
-    "answerWord": "basic"
+    "answerWord": "partially"
   },
   {
     "id": 553,
     "sourceNo": 53,
-    "jp": "<u>細胞</u>は生き物の基本的な構成要素です。",
-    "en": "(　　　) are the basic building blocks of life.",
+    "jp": "賃金における<u>性</u>差はまだ非常に大きい。",
+    "en": "The (　　　) difference in wages is still very high.",
     "choices": [
-      "Candidates",
-      "Worlds",
-      "Restrictions",
-      "Cells"
+      "usage",
+      "whisper",
+      "taste",
+      "gender"
     ],
     "answer": 3,
-    "answerWord": "Cells"
+    "answerWord": "gender"
   },
   {
     "id": 554,
     "sourceNo": 54,
-    "jp": "すみません，塩<u>を取って</u>もらえますか。",
-    "en": "Excuse me,could you (　　　) me the salt?",
+    "jp": "最近では，生まれる前に赤ん坊の<u>性別</u>を知ることができる。",
+    "en": "Nowadays,you can know the (　　　) of your baby before it's born.",
     "choices": [
-      "receive",
-      "pass",
-      "endanger",
-      "interrupt"
+      "partner",
+      "sex",
+      "gene",
+      "organism"
     ],
     "answer": 1,
-    "answerWord": "pass"
+    "answerWord": "sex"
   },
   {
     "id": 555,
     "sourceNo": 55,
-    "jp": "彼は大学で動物の<u>行動</u>を研究している。",
-    "en": "He studies animal (　　　) at university.",
+    "jp": "新聞を読む時は，メディアの<u>先入観</u>に気をつけなければならない。",
+    "en": "When reading newspapers,we must be careful of media (　　　).",
     "choices": [
-      "dialect",
-      "notion",
-      "tendency",
-      "behavior"
+      "bias",
+      "dependence",
+      "ignorance",
+      "couple"
     ],
-    "answer": 3,
-    "answerWord": "behavior"
+    "answer": 0,
+    "answerWord": "bias"
   },
   {
     "id": 556,
     "sourceNo": 56,
-    "jp": "科学者たちは，事実を見つけるために多くの<u>実験</u>を行ってきた。",
-    "en": "Scientists have done many (　　　) to find out the fact.",
+    "jp": "<u>偏見</u>は時に社会に深く根付くことがある。",
+    "en": "(　　　) can sometimes be deeply rooted in society.",
     "choices": [
-      "blocks",
-      "experiments",
-      "stores",
-      "celebrations"
+      "Prejudice",
+      "Removal",
+      "Quarrel",
+      "Fashion"
     ],
-    "answer": 1,
-    "answerWord": "experiments"
+    "answer": 0,
+    "answerWord": "Prejudice"
   },
   {
     "id": 557,
     "sourceNo": 57,
-    "jp": "その小説がどう<u>終わる</u>か忘れた。",
-    "en": "I forgot how the novel (　　　).",
+    "jp": "われわれは<u>固定観念</u>を持つことを避けなければいけない。",
+    "en": "We should avoid (　　　).",
     "choices": [
-      "ended",
-      "terrified",
-      "proved",
-      "discovered"
+      "realizations",
+      "stereotypes",
+      "ideas",
+      "notions"
     ],
-    "answer": 0,
-    "answerWord": "ended"
+    "answer": 1,
+    "answerWord": "stereotypes"
   },
   {
     "id": 558,
     "sourceNo": 58,
-    "jp": "消防設備は定期<u>的</u>にチェックしている。",
-    "en": "We check the fire equipment on a regular (　　　).",
+    "jp": "彼は学校の女の子と<u>深く</u>恋に落ちた。",
+    "en": "He fell (　　　) in love with a girl in school.",
     "choices": [
-      "opinion",
-      "hatch",
-      "basis",
-      "lightning"
+      "back",
+      "deeply",
+      "apart",
+      "strictly"
     ],
-    "answer": 2,
-    "answerWord": "basis"
+    "answer": 1,
+    "answerWord": "deeply"
   },
   {
     "id": 559,
     "sourceNo": 59,
-    "jp": "路上喫煙をやめさせるため，警察がついに<u>行動</u>を起こした。",
-    "en": "The police finally took (　　　) to stop people smoking on the street.",
+    "jp": "そのあたりは水が<u>浅い</u>。",
+    "en": "The water is (　　　) there.",
     "choices": [
-      "investment",
-      "funeral",
-      "action",
-      "coast"
+      "sharp",
+      "shallow",
+      "dear",
+      "efficient"
     ],
-    "answer": 2,
-    "answerWord": "action"
+    "answer": 1,
+    "answerWord": "shallow"
   },
   {
     "id": 560,
     "sourceNo": 60,
-    "jp": "アンはフランス語を母国語<u>のように</u>話す。",
-    "en": "Ann speaks French (　　　) her mother tongue.",
+    "jp": "その問題の<u>根源</u>には基準となる測定がないことがある。",
+    "en": "The (　　　) of the problem is that there is no standard measurement.",
     "choices": [
-      "outside",
-      "like",
-      "below",
-      "including"
+      "insurance",
+      "energy",
+      "root",
+      "business"
     ],
-    "answer": 1,
-    "answerWord": "like"
+    "answer": 2,
+    "answerWord": "root"
   },
   {
     "id": 561,
     "sourceNo": 61,
-    "jp": "その考え方はある若い<u>研究者</u>による。",
-    "en": "That way of thinking comes from a young (　　　).",
+    "jp": "その問題の正確な原因<u>を突き止める</u>のは難しい。",
+    "en": "It is difficult to (　　　) down the exact cause of the problem.",
     "choices": [
-      "selection",
-      "researcher",
-      "master",
-      "adventure"
+      "seize",
+      "split",
+      "pin",
+      "drown"
     ],
-    "answer": 1,
-    "answerWord": "researcher"
+    "answer": 2,
+    "answerWord": "pin"
   },
   {
     "id": 562,
     "sourceNo": 62,
-    "jp": "彼は大学のコースのために<u>研究</u>をしている。",
-    "en": "He is undertaking some (　　　) for his university course.",
+    "jp": "趣味が私の自由時間のほとんど<u>を占めている</u>。",
+    "en": "My hobbies (　　　) most of my free time.",
     "choices": [
-      "catalyst",
-      "research",
-      "personality",
-      "currency"
+      "occupy",
+      "explore",
+      "clip",
+      "cross"
     ],
-    "answer": 1,
-    "answerWord": "research"
+    "answer": 0,
+    "answerWord": "occupy"
   },
   {
     "id": 563,
     "sourceNo": 63,
-    "jp": "ウェブサイトに関するオンライン<u>調査</u>に答えた。",
-    "en": "I answered an online (　　　) about the website.",
+    "jp": "彼は祖父に<u>似ている</u>。",
+    "en": "He (　　　) his grandfather.",
     "choices": [
-      "observation",
-      "sight",
-      "survey",
-      "trust"
+      "dedicates",
+      "resembles",
+      "relaxes",
+      "entertains"
     ],
-    "answer": 2,
-    "answerWord": "survey"
+    "answer": 1,
+    "answerWord": "resembles"
   },
   {
     "id": 564,
     "sourceNo": 64,
-    "jp": "気温は10度から15度の間で<u>変化する</u>。",
-    "en": "The temperature (　　　) between 10 and 15 degrees.",
+    "jp": "インターネットは人々の世界に対する<u>認識</u>を変えた。",
+    "en": "The Internet has changed people's (　　　) of the world.",
     "choices": [
-      "lies",
-      "varies",
-      "guides",
-      "focuses"
+      "perception",
+      "parliament",
+      "trend",
+      "effectiveness"
     ],
-    "answer": 1,
-    "answerWord": "varies"
+    "answer": 0,
+    "answerWord": "perception"
   },
   {
     "id": 565,
     "sourceNo": 65,
-    "jp": "私は<u>とくにこれといって</u>することがない。",
-    "en": "I have nothing (　　　) to do.",
+    "jp": "娘は毎週金曜日の夕方に<u>バレエ</u>を習っていた。",
+    "en": "My daughter took (　　　) lessons every Friday evening.",
     "choices": [
-      "ridiculous",
-      "general",
-      "obvious",
-      "particular"
+      "aviation",
+      "gratitude",
+      "bullet",
+      "ballet"
     ],
     "answer": 3,
-    "answerWord": "particular"
+    "answerWord": "ballet"
   },
   {
     "id": 566,
     "sourceNo": 66,
-    "jp": "友人は私たちにそのおいしいラーメン屋に行くこと<u>を提案した</u>。",
-    "en": "My friend (　　　) that we go to the good ramen restaurant.",
+    "jp": "あなたのスピーチはあの<u>場</u>にふさわしいものだった。",
+    "en": "Your speech was appropriate to the (　　　).",
     "choices": [
-      "paid",
-      "concluded",
-      "suggested",
-      "drew"
+      "solid",
+      "spectator",
+      "occasion",
+      "suicide"
     ],
     "answer": 2,
-    "answerWord": "suggested"
+    "answerWord": "occasion"
   },
   {
     "id": 567,
     "sourceNo": 67,
-    "jp": "先生に遅刻した理由<u>を説明し</u>なければならなかった。",
-    "en": "I had to (　　　) to the teacher why I was late.",
+    "jp": "大阪での休暇のためにホテルの部屋<u>を予約した</u>。",
+    "en": "I (　　　) hotel rooms for our holiday in Osaka.",
     "choices": [
-      "postpone",
-      "explain",
-      "engage",
-      "surround"
+      "fed",
+      "seized",
+      "acknowledged",
+      "reserved"
     ],
-    "answer": 1,
-    "answerWord": "explain"
+    "answer": 3,
+    "answerWord": "reserved"
   },
   {
     "id": 568,
     "sourceNo": 68,
-    "jp": "父は私に大きな<u>影響</u>を与えている。",
-    "en": "My father has a great (　　　) on me.",
+    "jp": "会合<u>は中止さ</u>れた。",
+    "en": "The meeting was (　　　).",
     "choices": [
-      "globalization",
-      "trend",
-      "substance",
-      "influence"
+      "modified",
+      "motivated",
+      "canceled",
+      "calculated"
     ],
-    "answer": 3,
-    "answerWord": "influence"
+    "answer": 2,
+    "answerWord": "canceled"
   },
   {
     "id": 569,
     "sourceNo": 69,
-    "jp": "彼は時計を<u>直してくれた</u>。",
-    "en": "He (　　　) the watch for me.",
+    "jp": "私はコンサートの前にとても<u>興奮してい</u>た。",
+    "en": "I was so (　　　) before the concert.",
     "choices": [
-      "organized",
-      "fixed",
-      "served",
-      "modified"
+      "teased",
+      "astonished",
+      "excited",
+      "polished"
     ],
-    "answer": 1,
-    "answerWord": "fixed"
+    "answer": 2,
+    "answerWord": "excited"
   },
   {
     "id": 570,
     "sourceNo": 70,
-    "jp": "この部屋からの<u>眺め</u>は美しい。",
-    "en": "The (　　　) from this room is beautiful.",
+    "jp": "その新聞記事は<u>いくぶん</u>誇張されている。",
+    "en": "The newspaper reports are (　　　) exaggerated.",
     "choices": [
-      "center",
-      "view",
-      "resolution",
-      "head"
+      "somehow",
+      "anyway",
+      "somewhat",
+      "anymore"
     ],
-    "answer": 1,
-    "answerWord": "view"
+    "answer": 2,
+    "answerWord": "somewhat"
   },
   {
     "id": 571,
     "sourceNo": 71,
-    "jp": "私は青か白のシャツを着る<u>傾向がある</u>。",
-    "en": "I (　　　) to wear blue or white shirts.",
+    "jp": "私は木に<u>寄りかかり</u>ながら，彼を10分ほど待った。",
+    "en": "I waited for him for about 10 minutes,(　　　) against a tree.",
     "choices": [
-      "feed",
-      "allow",
-      "recall",
-      "tend"
+      "quaking",
+      "ceasing",
+      "residing",
+      "leaning"
     ],
     "answer": 3,
-    "answerWord": "tend"
+    "answerWord": "leaning"
   },
   {
     "id": 572,
     "sourceNo": 72,
-    "jp": "彼は<u>プロ</u>野球選手になることを決めた。",
-    "en": "He decided to become a (　　　) baseball player.",
+    "jp": "彼は<u>薄い</u>雑誌に無料広告を載せた。",
+    "en": "He put a free notice in a (　　　) magazine.",
     "choices": [
-      "concrete",
-      "respectful",
-      "professional",
-      "limited"
+      "protective",
+      "close",
+      "terrible",
+      "thin"
     ],
-    "answer": 2,
-    "answerWord": "professional"
+    "answer": 3,
+    "answerWord": "thin"
   },
   {
     "id": 573,
     "sourceNo": 73,
-    "jp": "いくつかの点でマウスの脳は人間の脳に<u>似ている</u>。",
-    "en": "Mouse brains are (　　　) to human brains in some ways.",
+    "jp": "なぜその商品がキャンセルされたのか，私たちは<u>困惑して</u>いる。",
+    "en": "We are (　　　) by why the product was canceled.",
     "choices": [
-      "perfect",
-      "poor",
-      "similar",
-      "superior"
+      "flowed",
+      "ceased",
+      "worn",
+      "puzzled"
     ],
-    "answer": 2,
-    "answerWord": "similar"
+    "answer": 3,
+    "answerWord": "puzzled"
   },
   {
     "id": 574,
     "sourceNo": 74,
-    "jp": "私は<u>30年</u>以上日本に住んでいる。",
-    "en": "I have lived in Japan for over three (　　　).",
+    "jp": "電車とホームの<u>すき間</u>に気をつけて。",
+    "en": "Be careful of the (　　　) between the train and the platform.",
     "choices": [
-      "novelist",
-      "sequences",
-      "decades",
-      "estate"
+      "forecast",
+      "action",
+      "classic",
+      "gap"
     ],
-    "answer": 2,
-    "answerWord": "decades"
+    "answer": 3,
+    "answerWord": "gap"
   },
   {
     "id": 575,
     "sourceNo": 75,
-    "jp": "10年後，私は同級生<u>がわから</u>なかった。",
-    "en": "After 10 years,I didn't (　　　) my classmate.",
+    "jp": "すぐ行きなさい。<u>そうしないと</u>遅れるよ。",
+    "en": "Go at once; (　　　) you will be late.",
     "choices": [
-      "encourage",
-      "specify",
-      "recognize",
-      "embrace"
+      "abroad",
+      "otherwise",
+      "indeed",
+      "gently"
     ],
-    "answer": 2,
-    "answerWord": "recognize"
+    "answer": 1,
+    "answerWord": "otherwise"
   },
   {
     "id": 576,
     "sourceNo": 76,
-    "jp": "昼食に<u>招待して</u>いただきありがとうございます。",
-    "en": "Thank you for (　　　) me to lunch.",
+    "jp": "市は新しい<u>市長</u>を選出した。",
+    "en": "The city has elected a new (　　　).",
     "choices": [
-      "inviting",
-      "touching",
-      "worrying",
-      "operating"
+      "manner",
+      "theorist",
+      "adventurer",
+      "mayor"
     ],
-    "answer": 0,
-    "answerWord": "inviting"
+    "answer": 3,
+    "answerWord": "mayor"
   },
   {
     "id": 577,
     "sourceNo": 77,
-    "jp": "その試験は大変な<u>難問</u>だとわかった。",
-    "en": "The quiz turned out to be quite a (　　　).",
+    "jp": "その製品は，将来地球に脅威<u>をもたらす</u>だろう。",
+    "en": "The product will (　　　) a threat to the earth in the future.",
     "choices": [
-      "oxygen",
-      "risk",
-      "challenge",
-      "business"
+      "decide",
+      "pollute",
+      "pose",
+      "behave"
     ],
     "answer": 2,
-    "answerWord": "challenge"
+    "answerWord": "pose"
   },
   {
     "id": 578,
     "sourceNo": 78,
-    "jp": "そのコンサートイベントは来週の日曜日に<u>開か</u>れる。",
-    "en": "The concert event will be (　　　) next Sunday.",
+    "jp": "そのサッカーチームは世界３位に<u>ランクされて</u>いる。",
+    "en": "The soccer team is (　　　) third in the world.",
     "choices": [
-      "originated",
-      "thrilled",
-      "held",
-      "traced"
+      "promoted",
+      "ruled",
+      "ranked",
+      "dedicated"
     ],
     "answer": 2,
-    "answerWord": "held"
+    "answerWord": "ranked"
   },
   {
     "id": 579,
     "sourceNo": 79,
-    "jp": "私は今日は<u>かなり</u>疲れた。",
-    "en": "I'm (　　　) tired today.",
+    "jp": "その政治家たちは税制<u>を改革し</u>たがっている。",
+    "en": "These politicians want to (　　　) the tax system.",
     "choices": [
-      "ultimately",
-      "rather",
-      "seriously",
-      "entirely"
+      "reform",
+      "distribute",
+      "acquire",
+      "freeze"
     ],
-    "answer": 1,
-    "answerWord": "rather"
+    "answer": 0,
+    "answerWord": "reform"
   },
   {
     "id": 580,
     "sourceNo": 80,
-    "jp": "彼らはすぐに結婚するように<u>見える</u>。",
-    "en": "It (　　　) that they will get married soon.",
+    "jp": "私は家を出る前にすべての窓とドアを<u>徹底的に</u>確認した。",
+    "en": "I (　　　) checked all the windows and doors before I left home.",
     "choices": [
-      "drives",
-      "describes",
-      "seems",
-      "starves"
+      "instead",
+      "thoroughly",
+      "partly",
+      "curiously"
     ],
-    "answer": 2,
-    "answerWord": "seems"
+    "answer": 1,
+    "answerWord": "thoroughly"
   },
   {
     "id": 581,
     "sourceNo": 81,
-    "jp": "2020年の主な<u>出来事</u>といえば何だと思いますか。",
-    "en": "What do you think are the chief (　　　) of 2020?",
+    "jp": "それは<u>まったく</u>間違いというわけではない。",
+    "en": "That's not (　　　) untrue.",
     "choices": [
-      "methods",
-      "trashes",
-      "events",
-      "emissions"
+      "somehow",
+      "still",
+      "slightly",
+      "altogether"
     ],
-    "answer": 2,
-    "answerWord": "events"
+    "answer": 3,
+    "answerWord": "altogether"
   },
   {
     "id": 582,
     "sourceNo": 82,
-    "jp": "人間の活動は環境に大きな<u>影響</u>を及ぼす。",
-    "en": "Human activity has a great (　　　) on the environment.",
+    "jp": "知識は経験不足を<u>補う</u>と思いますか。",
+    "en": "Do you think knowledge (　　　) for a lack of experience?",
     "choices": [
-      "experience",
-      "impact",
-      "tortoise",
-      "expense"
+      "interrupts",
+      "compensates",
+      "thrives",
+      "votes"
     ],
     "answer": 1,
-    "answerWord": "impact"
+    "answerWord": "compensates"
   },
   {
     "id": 583,
     "sourceNo": 83,
-    "jp": "ロシア語は学ぶのがとても<u>難しい</u>言語だ。",
-    "en": "Russian is a very (　　　) language to learn.",
+    "jp": "彼女は毎日ビタミン<u>サプリメント</u>を摂っている。",
+    "en": "She takes vitamin (　　　) every day.",
     "choices": [
-      "swift",
-      "normal",
-      "difficult",
-      "antique"
+      "replies",
+      "settlements",
+      "drawings",
+      "supplements"
     ],
-    "answer": 2,
-    "answerWord": "difficult"
+    "answer": 3,
+    "answerWord": "supplements"
   },
   {
     "id": 584,
     "sourceNo": 84,
-    "jp": "雨が降ら<u>ない限り</u>明日の朝はジョギングに行く予定だ。",
-    "en": "I will go jogging tomorrow morning (　　　) it rains.",
+    "jp": "その建物は道路の<u>向かい</u>側にある。",
+    "en": "The building is on the (　　　) side of the road.",
     "choices": [
-      "if",
-      "unless",
-      "as",
-      "while"
+      "rural",
+      "voluntary",
+      "opposite",
+      "significant"
     ],
-    "answer": 1,
-    "answerWord": "unless"
+    "answer": 2,
+    "answerWord": "opposite"
   },
   {
     "id": 585,
     "sourceNo": 85,
-    "jp": "彼は支配人の<u>地位</u>まで昇進した。",
-    "en": "He was promoted to the (　　　) of manager.",
+    "jp": "学生たちは大学の方針に<u>抗議する</u>ために集会を開いた。",
+    "en": "The students organized a meeting to (　　　) against the policy of the university.",
     "choices": [
-      "position",
-      "regulation",
-      "expectation",
-      "affection"
+      "negotiate",
+      "suffer",
+      "measure",
+      "protest"
     ],
-    "answer": 0,
-    "answerWord": "position"
+    "answer": 3,
+    "answerWord": "protest"
   },
   {
     "id": 586,
     "sourceNo": 86,
-    "jp": "運転者は道路の<u>状態</u>によってスピードを変えなければならない。",
-    "en": "Drivers must change their speed depending on the road (　　　).",
+    "jp": "その動画を見たいという誘惑<u>に我慢</u>できなかった。",
+    "en": "I couldn't (　　　) the temptation to watch the video.",
     "choices": [
-      "conditions",
-      "perspectives",
-      "physicians",
-      "institutes"
+      "grab",
+      "throw",
+      "enable",
+      "resist"
     ],
-    "answer": 0,
-    "answerWord": "conditions"
+    "answer": 3,
+    "answerWord": "resist"
   },
   {
     "id": 587,
     "sourceNo": 87,
-    "jp": "新しい銀行口座を開設するために，<u>用紙</u>に記入しなければならなかった。",
-    "en": "I had to fill out a (　　　) to open a new bank account.",
+    "jp": "チームメンバーの中には新しいコーチに<u>敵意をもつ</u>者もいる。",
+    "en": "Some of the team members are (　　　) to the new coach.",
     "choices": [
-      "code",
-      "form",
-      "pace",
-      "booth"
+      "frank",
+      "hostile",
+      "explosive",
+      "reciprocal"
     ],
     "answer": 1,
-    "answerWord": "form"
+    "answerWord": "hostile"
   },
   {
     "id": 588,
     "sourceNo": 88,
-    "jp": "植物は複雑な<u>組織体</u>である。",
-    "en": "A plant is a complex (　　　).",
+    "jp": "警察はショッピングセンターまで窃盗団<u>を追跡した</u>。",
+    "en": "The police (　　　) the thieves into the shopping center.",
     "choices": [
-      "structure",
-      "momentum",
-      "symptom",
-      "sorrow"
+      "modified",
+      "dominated",
+      "crashed",
+      "pursued"
     ],
-    "answer": 0,
-    "answerWord": "structure"
+    "answer": 3,
+    "answerWord": "pursued"
   },
   {
     "id": 589,
     "sourceNo": 89,
-    "jp": "田舎での生活は都市での生活とは<u>まったく</u>異なる。",
-    "en": "Life in the countryside is (　　　) different from life in the city.",
+    "jp": "私は自分の家族の歴史を300年以上前まで何とか<u>たどる</u>ことができた。",
+    "en": "I managed to (　　　) my family history back over 300 years.",
     "choices": [
-      "normally",
-      "happily",
-      "apart",
-      "completely"
+      "abstract",
+      "confuse",
+      "trace",
+      "venture"
     ],
-    "answer": 3,
-    "answerWord": "completely"
+    "answer": 2,
+    "answerWord": "trace"
   },
   {
     "id": 590,
     "sourceNo": 90,
-    "jp": "私はより公平な<u>社会</u>のために働きたい。",
-    "en": "I'd like to work for a fairer (　　　).",
+    "jp": "ほとんどの犬は他の動物を<u>追いかける</u>のが好きだ。",
+    "en": "Most dogs like to (　　　) other animals.",
     "choices": [
-      "absence",
-      "journey",
-      "movement",
-      "society"
+      "graduate",
+      "equip",
+      "chase",
+      "engage"
     ],
-    "answer": 3,
-    "answerWord": "society"
+    "answer": 2,
+    "answerWord": "chase"
   },
   {
     "id": 591,
     "sourceNo": 91,
-    "jp": "私たちの町を流れる川はとても<u>幅が広い</u>。",
-    "en": "The river which runs through our town is very (　　　).",
+    "jp": "アリはフェロモンを使って<u>跡</u>をつける。",
+    "en": "Ants use pheromones to mark their (　　　).",
     "choices": [
-      "wide",
-      "enthusiastic",
-      "chief",
-      "popular"
+      "trail",
+      "variety",
+      "consumer",
+      "civilian"
     ],
     "answer": 0,
-    "answerWord": "wide"
+    "answerWord": "trail"
   },
   {
     "id": 592,
     "sourceNo": 92,
-    "jp": "その学生たちの年齢層は18歳から25歳に<u>及ぶ</u>。",
-    "en": "The students' ages (　　　) from 18 to 25.",
+    "jp": "<u>自由に</u>意見を言ってください。",
+    "en": "Please express your opinion (　　　).",
     "choices": [
-      "succeed",
-      "range",
-      "adapt",
-      "fit"
+      "freely",
+      "slightly",
+      "accordingly",
+      "promptly"
     ],
-    "answer": 1,
-    "answerWord": "range"
+    "answer": 0,
+    "answerWord": "freely"
   },
   {
     "id": 593,
     "sourceNo": 93,
-    "jp": "彼女は<u>有能な</u>医師だ。",
-    "en": "She is an (　　　) doctor.",
+    "jp": "彼女はついにいくつもの困難<u>を克服した</u>。",
+    "en": "She (　　　) many difficulties at last.",
     "choices": [
-      "able",
-      "honest",
-      "elder",
-      "enormous"
+      "adapted",
+      "fought",
+      "overcame",
+      "mounted"
     ],
-    "answer": 0,
-    "answerWord": "able"
+    "answer": 2,
+    "answerWord": "overcame"
   },
   {
     "id": 594,
     "sourceNo": 94,
-    "jp": "この眼鏡はあなたをもっとよく見<u>えるようにする</u>だろう。",
-    "en": "These glasses will (　　　) you to see much better.",
+    "jp": "我々が生産のスピードを上げなければ，需要が供給<u>を上回る</u>だろう。",
+    "en": "Demand will (　　　) supply if we don't speed up production.",
     "choices": [
-      "reach",
-      "simplify",
-      "enable",
-      "modify"
+      "overtake",
+      "overcast",
+      "overcharge",
+      "overcome"
     ],
-    "answer": 2,
-    "answerWord": "enable"
+    "answer": 0,
+    "answerWord": "overtake"
   },
   {
     "id": 595,
     "sourceNo": 95,
-    "jp": "家事には料理と掃除が<u>含まれる</u>。",
-    "en": "Household duties (　　　) cooking and cleaning.",
+    "jp": "この店では新しいコンピューターを<u>限定</u>価格で提供している。",
+    "en": "The store is offering an (　　　) deal on the new computer.",
     "choices": [
-      "quake",
-      "weigh",
-      "include",
-      "celebrate"
+      "exclusive",
+      "economic",
+      "intense",
+      "extinct"
     ],
-    "answer": 2,
-    "answerWord": "include"
+    "answer": 0,
+    "answerWord": "exclusive"
   },
   {
     "id": 596,
     "sourceNo": 96,
-    "jp": "新聞<u>によると</u>，彼は今年チームを移籍するそうだ。",
-    "en": "(　　　) (　　　) the newspapers,he is going to change teams this year.",
+    "jp": "私は肉が好きなので，余分な脂肪<u>を落とす</u>のは難しい。",
+    "en": "It's hard for me to get (　　　) of excess fat because I like meat.",
     "choices": [
-      "Due to",
-      "According to",
-      "Along with",
-      "Depending on"
+      "amount",
+      "rid",
+      "rare",
+      "free"
     ],
     "answer": 1,
-    "answerWord": "According to"
+    "answerWord": "rid"
   },
   {
     "id": 597,
     "sourceNo": 97,
-    "jp": "<u>医療</u>機器は20世紀に大いに進歩した。",
-    "en": "(　　　) instruments advanced a great deal in the 20th century.",
+    "jp": "彼女は機械工学において高度な<u>専門知識</u>を持っている。",
+    "en": "She has a high level of (　　　) in mechanical engineering.",
     "choices": [
-      "Medical",
-      "Visual",
-      "Rapid",
-      "Ill"
+      "navy",
+      "recovery",
+      "expertise",
+      "minimum"
     ],
-    "answer": 0,
-    "answerWord": "Medical"
+    "answer": 2,
+    "answerWord": "expertise"
   },
   {
     "id": 598,
     "sourceNo": 98,
-    "jp": "ミカはギター演奏の<u>熟達者</u>だ。",
-    "en": "Mika is an (　　　) at playing the guitar.",
+    "jp": "誰もが彼のことを<u>普通の</u>若者だと思っていた。",
+    "en": "Everybody thought that he was an (　　　) young man.",
     "choices": [
-      "ambition",
-      "agriculture",
-      "expert",
-      "enemy"
+      "illegal",
+      "atmospheric",
+      "ordinary",
+      "exotic"
     ],
     "answer": 2,
-    "answerWord": "expert"
+    "answerWord": "ordinary"
   },
   {
     "id": 599,
     "sourceNo": 99,
-    "jp": "そのビジネスマンにとって今日もごく<u>普通の</u>１日だった。",
-    "en": "It was just another (　　　) day for the businessman.",
+    "jp": "私たちは<u>青年期</u>に，人生で最も大きな変化を経験する。",
+    "en": "We experience the most change in our lives when we are (　　　).",
     "choices": [
-      "international",
-      "normal",
-      "tense",
-      "smart"
+      "lecturers",
+      "assistants",
+      "adolescents",
+      "recreations"
     ],
-    "answer": 1,
-    "answerWord": "normal"
+    "answer": 2,
+    "answerWord": "adolescents"
   },
   {
     "id": 600,
     "sourceNo": 100,
-    "jp": "日本では18歳になると法律上の<u>成人</u>になる。",
-    "en": "People become legal (　　　) in Japan when they turn 18.",
+    "jp": "スタッフの大<u>部分</u>がその研修コースを受講する必要がある。",
+    "en": "A large (　　　) of staff need to take the training course.",
     "choices": [
-      "products",
-      "adults",
-      "peasants",
-      "conferences"
+      "sustainability",
+      "arrow",
+      "proportion",
+      "circumstance"
     ],
-    "answer": 1,
-    "answerWord": "adults"
+    "answer": 2,
+    "answerWord": "proportion"
   }
 ];
